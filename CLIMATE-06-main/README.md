@@ -36,7 +36,7 @@ Python, [PyTorch / TensorFlow], [OpenCV], NumPy, Pandas, [dashboard tool, for ex
 | `requirements.txt` | Python dependencies |
 
 ## Dataset
-
+[DeepGlobe Dataset, https://www.kaggle.com/datasets/balraj98/deepglobe-land-cover-classification-dataset, 6,226 images.]
 
 ## Method
 
@@ -44,9 +44,6 @@ Python, [PyTorch / TensorFlow], [OpenCV], NumPy, Pandas, [dashboard tool, for ex
 2. **Road extraction:** [model name] trained to segment roads from satellite images.
 3. **Change detection:** comparing predictions for the same area across time to find new or changed roads.
 4. **Alerting:** marking affected roads and showing alerts in the dashboard.
-
-## Results
-
 
 ## How to run
 
@@ -56,7 +53,3 @@ cd <repo-name>
 pip install -r requirements.txt
 python main.py
 ```
-
-## Author
-
-Naga Varsha Goduguluri
